@@ -1,0 +1,13 @@
+{
+  "name": "ccms",
+  "displayName": "CCMS",
+  "version": "0.1.0",
+  "description": "Build a website with CCMS, and run its forms, shop, booking and mailing lists from your AI assistant.",
+  "author": { "name": "Cehlin Solutions AB", "url": "https://ccms.build" },
+  "homepage": "https://ccms.build",
+  "repository": "https://github.com/CehlinSolutions/ccms-skills",
+  "documentationUrl": "https://handbook.ccms.site",
+  "privacyPolicyUrl": "https://ccms.build/privacy/",
+  "license": "MIT",
+  "keywords": ["ccms", "website", "seo", "forms", "webshop", "booking"]
+}

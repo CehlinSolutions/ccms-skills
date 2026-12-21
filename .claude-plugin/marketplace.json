@@ -1,0 +1,13 @@
+{
+  "name": "ccms",
+  "description": "The official plugin and skills for CCMS (ccms.build).",
+  "owner": { "name": "Cehlin Solutions AB", "url": "https://ccms.build" },
+  "plugins": [
+    {
+      "name": "ccms",
+      "source": "./",
+      "description": "Build a website with CCMS, and run its forms, shop, booking and mailing lists from your AI assistant.",
+      "category": "development"
+    }
+  ]
+}

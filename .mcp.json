@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ccms": {
+      "type": "http",
+      "url": "https://api.ccms.build/connect/v1/mcp"
+    }
+  }
+}
